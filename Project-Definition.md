@@ -17,4 +17,7 @@ http://effingweatherapp.com/
 - Background automatically sets itself to a color that represents the outdoor weather, but the app also allows the user to take a picture of current weather and set that as the background instead! 
 - App also gives user suggestions of what to do, like stay in bed if it's "effing" cold. 
 
+http://gethaze.com/
+- Clean and simple. No superfluous content to distract the user from it's intended purpose
+
 *Pros/Cons of each? 
