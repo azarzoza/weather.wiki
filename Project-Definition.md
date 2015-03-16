@@ -4,7 +4,7 @@
 
 # What is going to be different about your weather site/app?
 
-* 
+* Show the weather that I want to see first, allow for conciseness and a simple design. 
 
 # Research. Find other weather sites/apps/channels, etc. **not** listed
 http://www.authenticweather.com/
